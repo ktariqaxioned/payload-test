@@ -21,6 +21,9 @@ export default async function DashboardLayout({
           RenewalRadar
         </Link>
         <div className="dashboard-user">
+          <Link className="button-secondary" href="/dashboard/new">
+            New
+          </Link>
           <span>{user.email}</span>
           <form action={logoutAction}>
             <button type="submit">Log out</button>
